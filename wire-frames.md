@@ -9,4 +9,4 @@
 
 
 ## Spot page
-![](file:///home/pc/appacademy/w15/wireframes%20and%20color%20pallet/locationpage.png)
+![](https://github.com/030820acc/Airdnd_w15project_AdamCole/blob/main/frontend/public/wireframes%20and%20color%20pallet/locationpage.png)
