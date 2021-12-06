@@ -1,5 +1,5 @@
 ## Splash page
-![](file:///home/pc/appacademy/w15/wireframes%20and%20color%20pallet/splashloginpage.png)
+
 
 ## User page
 ![](file:///home/pc/appacademy/w15/wireframes%20and%20color%20pallet/user%20page.png)
